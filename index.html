@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greek Letter to Number Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Greek Letter to Number Converter</h1>
+            <p>Convert Greek letters to their ancient numerical values</p>
+        </header>
+        
+        <main>
+            <div class="input-section">
+                <label for="greekInput">Enter Greek word:</label>
+                <input 
+                    type="text" 
+                    id="greekInput" 
+                    placeholder="Type Greek letters here..."
+                    autocomplete="off"
+                >
+            </div>
+            
+            <div class="result-section">
+                <div class="breakdown" id="breakdown"></div>
+                <div class="total" id="total"></div>
+            </div>
+            
+            <div class="info-section">
+                <h3>Greek Letter Values</h3>
+                <div class="letter-grid" id="letterGrid"></div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
