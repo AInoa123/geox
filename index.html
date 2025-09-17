@@ -3,35 +3,63 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Greek Letter to Number Converter</title>
+    <title>MATRIX GREEK NUMEROLOGY SYSTEM</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
 </head>
 <body>
+    <div class="matrix-rain" id="matrixRain"></div>
     <div class="container">
         <header>
-            <h1>Greek Letter to Number Converter</h1>
-            <p>Convert Greek letters to their ancient numerical values</p>
+            <div class="terminal-header">
+                <div class="terminal-buttons">
+                    <span class="btn red"></span>
+                    <span class="btn yellow"></span>
+                    <span class="btn green"></span>
+                </div>
+                <div class="terminal-title">MATRIX GREEK NUMEROLOGY SYSTEM v2.0.1</div>
+            </div>
+            <h1 class="matrix-title">
+                <span class="glitch" data-text="GREEK NUMEROLOGY">GREEK NUMEROLOGY</span>
+            </h1>
+            <p class="matrix-subtitle">> CONVERT GREEK LETTERS TO ANCIENT NUMERICAL VALUES</p>
         </header>
         
-        <main>
+        <main class="terminal-window">
             <div class="input-section">
-                <label for="greekInput">Enter Greek word:</label>
-                <input 
-                    type="text" 
-                    id="greekInput" 
-                    placeholder="Type Greek letters here..."
-                    autocomplete="off"
-                >
+                <div class="terminal-prompt">
+                    <span class="prompt-symbol">></span>
+                    <span class="prompt-text">Enter Greek word:</span>
+                </div>
+                <div class="input-container">
+                    <input 
+                        type="text" 
+                        id="greekInput" 
+                        placeholder="Type Greek letters here..."
+                        autocomplete="off"
+                        class="matrix-input"
+                    >
+                    <button id="pronounceBtn" type="button" title="Pronounce word" class="matrix-button">
+                        🔊
+                    </button>
+                </div>
             </div>
             
             <div class="result-section">
-                <div class="breakdown" id="breakdown"></div>
+                <div class="terminal-output">
+                    <div class="output-header">CALCULATION BREAKDOWN:</div>
+                    <div class="breakdown" id="breakdown"></div>
+                </div>
                 <div class="total" id="total"></div>
             </div>
             
             <div class="info-section">
-                <h3>Greek Letter Values</h3>
-                <div class="letter-grid" id="letterGrid"></div>
+                <div class="terminal-section">
+                    <div class="section-header">GREEK LETTER VALUES DATABASE</div>
+                    <div class="letter-grid" id="letterGrid"></div>
+                </div>
             </div>
         </main>
     </div>
